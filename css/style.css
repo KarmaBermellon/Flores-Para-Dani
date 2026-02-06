@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;1,900&display=swap');
+*{
+    font-family: 'Poppins',cursive;
+}
+body{
+    color: azure;
+    width: 100%;
+    height: 82vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 0, 0);
+    /* padding-top: -30; */
+}
+
+
+.botones{
+    padding: 9px;
+    border-radius: 80px;
+    background-color: transparent;
+    border: none;
+}
+
+
+.botones a{
+    background-color: #ff7eee;
+    padding: 9px;
+    border-radius: 80px;
+    -webkit-border-radius: 80px;
+    -moz-border-radius: 80px;
+    -ms-border-radius: 80px;
+    -o-border-radius: 80px;
+
+}
+
+.botones a:focus{
+    background-color: rgb(255, 103, 255);
+}
+
+.greetings{
+    font-size: 7rem;
+    font-weight: 900;
+}
+.greetings > span{
+    animation: glow 2.5s ease-in-out infinite;
+}
+@keyframes glow{
+    0%, 100%{
+        color: #fff;
+        text-shadow: 0 0 12px #fd7bec, 0 0 50px #ff69e6, 0 0 100px #39c6d6;
+    }
+    10%, 90%{
+        color: #111;
+        text-shadow: none;
+    }
+}
+.greetings > span:nth-child(2){
+    animation-delay: .2s ;
+}
+.greetings > span:nth-child(3){
+    animation-delay: .4s ;
+}
+.greetings > span:nth-child(4){
+    animation-delay: .6s;
+}
+.greetings > span:nth-child(5){
+    animation-delay: .8s;
+}
+.greetings > span:nth-child(6){
+    animation-delay: 1s;
+}
+.greetings > span:nth-child(7){
+    animation-delay: 1.2s;
+}
+.greetings > span:nth-child(8){
+    animation-delay: 1.4s;
+}
+.greetings > span:nth-child(9){
+    animation-delay: 1.6s;
+}
+.greetings > span:nth-child(10){
+    animation-delay: 1.8s;
+}
+.greetings > span:nth-child(11){
+    animation-delay: 2s;
+}
+.greetings > span:nth-child(12){
+    animation-delay: 2.2s;
+}
+.greetings > span:nth-child(13){
+    animation-delay: 2.4s;
+}
+.greetings > span:nth-child(14){
+    animation-delay: 2.6s;
+}
+.greetings > span:nth-child(15){
+    animation-delay: 2.8s;
+}
+.greetings > span:nth-child(16){
+    animation-delay: 3s;
+}
+.greetings > span:nth-child(17){
+    animation-delay: 3.2s;
+}
+.greetings > span:nth-child(18){
+    animation-delay: 3.4s;
+}
+.greetings > span:nth-child(19){
+    animation-delay: 3.6s;
+}
+.greetings > span:nth-child(20){
+    animation-delay: 3.8s;
+}
+.greetings > span:nth-child(21){
+    animation-delay: 4s;
+}
+.greetings > span:nth-child(22){
+    animation-delay: 4.2s;
+}
+.greetings > span:nth-child(23){
+    animation-delay: 4.4s;
+}
+.greetings > span:nth-child(24){
+    animation-delay: 4.6s;
+}
+.greetings > span:nth-child(25){
+    animation-delay: 4.8s;
+}
+
+.description{
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.button a{
+    text-decoration: none;
+    font-size: 1rem;
+    color: #111;
+}
+
+@media screen and (max-width:574px){
+    .greetings{
+        display: block;
+        font-size: 4rem;
+        font-weight: 800;
+        text-align: center;
+    }
+    .description{
+        font-size: 2rem;
+    }
+    
+    .button a{
+        font-size: 1rem;
+    }
+}
+
+/* 🌸 PÉTALOS CAYENDO 🌸 */
+.petalos {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.petalo {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: pink; /* se ve bien sobre fondo negro */
+    border-radius: 0 100% 100% 100%;
+    opacity: 0.9;
+    box-shadow:
+        0 0 8px rgba(255, 182, 193, 0.8),
+        0 0 16px rgba(255, 105, 180, 0.6),
+        0 0 24px rgba(255, 105, 180, 0.4);
+
+    animation: caer linear infinite;
+}
+
+@keyframes caer {
+    from {
+        transform: translate(-20px, -40px) rotate(0deg);
+    }
+    to {
+        transform: translate(20px, 110vh) rotate(360deg);
+    }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="img/flowers.png" type="image/x-icon">
+    <title>Happy birthday Danielita</title>
+
+</head>
+
+<body>
+    <div class="greetings">
+        <span>H</span>
+        <span>a</span>
+        <span>p</span>
+        <span>p</span>
+        <span>p</span>
+        <span>y</span>
+        <span></span>
+        <span>B</span>
+        <span>i</span>
+        <span>r</span>
+        <span>t</span>
+        <span>h</span>
+        <span>d</span>
+        <span>a</span>
+        <span>y</span>
+        <span>!</span>
+        <br>
+        <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+        <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;D</span>
+        <span>a</span>
+        <span>n</span>
+        <span>i</span>
+        <span>i</span>
+        <span>i</span>
+        <span>i</span>
+    </div>
+    <div class="petalos"></div>
+    <div class="description">
+        <span>UN PEQUEÑO DETALLE PARA LA PERSONA MAS EXEPCIONAL QUE HE CONOCIDO 🥰</span>
+    </div>
+    <div class="button">
+        <button class="botones">
+            <a href="flower.html" style="color: #fff;">CLICK AQUÍ</a>
+        </button>
+    </div>
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const contenedor = document.querySelector(".petalos");
+
+        for (let i = 0; i < 40; i++) {
+            const petalo = document.createElement("div");
+            petalo.className = "petalo";
+            petalo.style.left = Math.random() * 100 + "vw";
+            petalo.style.animationDuration = (5 + Math.random() * 5) + "s";
+            petalo.style.animationDelay = Math.random() * 5 + "s";
+            contenedor.appendChild(petalo);
+        }
+    });
+    </script>
+    
+</body>
+
+</html>
