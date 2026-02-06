@@ -1722,6 +1722,26 @@ h1 {
   }
 }
 
+/* ===== VERSION CELULAR ===== */
+@media (max-width: 768px) {
+
+  .flower {
+    transform: scale(0.6);
+  }
+
+  .flowers {
+    transform: scale(0.8);
+  }
+
+}
+@media (max-width: 768px) {
+
+  .flowers {
+    transform: scale(0.65);
+  }
+
+}
+
 
 
 /* Agregar más estilos según sea necesario */
